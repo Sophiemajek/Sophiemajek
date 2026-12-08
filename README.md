@@ -1,7 +1,7 @@
 ## Sophie Majek | Identity & Access Management Analyst
 Identity Governance | Active Directory | Microsoft Entra ID | RBAC
 
-📍 Texas· m3majek@gmail.com
+📍 Texas· sophiemjek@gmail.com
 
 ## Professional profile
 I am an Identity & Access Management (IAM) Analyst with hands-on experience working in cybersecurity operations, where I have been involved in identity lifecycle management, user access provisioning, role-based access control (RBAC), Active Directory administration, access reviews, and security policy implementation.
